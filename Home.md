@@ -18,3 +18,15 @@ Some examples are provided as jupyter notebooks.
 conda activate videoanalytics-gpu.yml
 jupyter notebook .
 ~~~
+
+## Training a custom object detector with DarkNet
+
+FIXME
+
+## Exporting YOLOv4 weights to Tensorflow
+
+FIXME
+
+## Training a custom feature extractor for DeepSORT
+
+FIXME
