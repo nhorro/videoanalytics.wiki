@@ -19,6 +19,27 @@ conda activate videoanalytics-gpu.yml
 jupyter notebook .
 ~~~
 
+## Documentation
+
+Generate HTML documentation.
+
+~~~bash
+make html
+~~~
+
+Generate PDF documentation.
+
+~~~bash
+make latexpdf
+~~~
+
+Update/generate UML diagrams (requires PlantUML)
+
+~~~bash
+make uml
+~~~
+
+
 ## Training a custom object detector with DarkNet
 
 FIXME
