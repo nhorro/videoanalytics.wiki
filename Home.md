@@ -19,6 +19,18 @@ conda activate videoanalytics-gpu.yml
 jupyter notebook .
 ~~~
 
+Posible workaround for error:
+
+~~~
+2021-07-04 10:13:53.920896: W tensorflow/stream_executor/platform/default/dso_loader.cc:59] Could not load dynamic library 'libcudart.so.10.1'; dlerror: libcudart.so.10.1: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/nhorro/catkin_ws/devel/lib:/opt/ros/melodic/lib
+2021-07-04 10:13:53.920969: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+~~~
+
+~~~
+cd /usr/local/cuda/lib64/
+sudo ln -sf libcudart.so.10.2 libcudart.so.10.1
+~~~
+
 ## Documentation
 
 Generate HTML documentation.
