@@ -58,7 +58,7 @@ FIXME
 
 ## Exporting YOLOv4 weights to Tensorflow
 
-FIXME
+Follow instructions from [tensorflow-yolov4-tflite](https://github.com/hunglc007/tensorflow-yolov4-tflite).
 
 ## Training a custom feature extractor for DeepSORT
 
