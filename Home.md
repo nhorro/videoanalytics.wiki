@@ -1,5 +1,7 @@
 Videoanalytics is a library for exploring ways of extracting information from video.
 
+- [Official documentation (readthedocs)](https://videoanalytics.readthedocs.io/en/l)
+
 # Instructions for developers
 
 ## Running in conda environment with GPU
@@ -49,6 +51,12 @@ Update/generate UML diagrams (requires PlantUML)
 
 ~~~bash
 make uml
+~~~
+
+Update github pages documentation.
+
+~~~bash
+make githubpages
 ~~~
 
 
